@@ -157,7 +157,7 @@ function press(k){if(Date.now()<until)return;if(k==="⌫")code=code.slice(0,-1);
 dots();
 let locked=false;
 function wait(){const s=Math.ceil((until-Date.now())/1000);const on=s>0;document.querySelectorAll("#lock button").forEach(b=>b.disabled=on);
- if(on)$("msg").textContent=`٣ محاولات غلط استني يقلب بابا ${s} ثانية وجربي تاني`;else if(locked)$("msg").textContent="جربي تاني يا قلبي 💗";locked=on}
+ if(on)$("msg").textContent=`٣ محاولات غلط استني يقلب بابا ${s} ثانية وجربي تاني`;else if(locked)$("msg").textContent="جربي تاني يست البنات";locked=on}
 wait();setInterval(wait,500);
 const b64=t=>Uint8Array.from(atob(t),x=>x.charCodeAt(0));
 async function unlock(pw){const [salt,iv,data]=C.box.map(b64),S=crypto.subtle;
