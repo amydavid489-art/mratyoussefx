@@ -1,15 +1,15 @@
 <!doctype html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>جواب ليكي</title>
+<title>لبنوتي ننوشتي</title>
 <meta name="claude:search" content="A pink Arabic love-letter gift page. Open a sealed envelope, read a letter, swipe memory photos, see a together counter and special dates, then answer a playful question.">
 <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--bg:#ffd9e4;--bg2:#f7a9c0;--ink:#6d1038;--paper:#fffaf6;--seal:#c2185b;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
-@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#3d0b22;--bg2:#6d1038;--ink:#ffe3ec;--paper:#ffeef3;--seal:#e0457b}}
 *{box-sizing:border-box;margin:0}
-body{background:var(--bg);color:var(--ink);font:400 17px/1.9 Tajawal,sans-serif;text-align:center;min-height:100vh;overflow-x:hidden}
-section{max-width:420px;margin:auto;padding:40px 22px}
+html{min-height:100%;background:var(--bg);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.9 Tajawal,sans-serif;text-align:center;min-height:100vh;min-height:100svh;overflow-x:hidden;width:100%;-webkit-font-smoothing:antialiased}
+section{width:100%;max-width:420px;margin:0 auto;padding:clamp(28px,7vw,40px) clamp(14px,5vw,22px)}
 h1,h2{font-family:"Aref Ruqaa",serif;line-height:1.6}
 [hidden]{display:none!important}
 button,input{font:700 17px Tajawal,sans-serif;border-radius:99px;padding:10px 24px;border:2px solid var(--seal)}
@@ -24,7 +24,7 @@ input{background:var(--paper);color:#6d1038;width:100%;text-align:center;margin:
 .card{position:absolute;inset:0;background:var(--paper);color:#6d1038;padding:12px 12px 0;border-radius:10px;box-shadow:0 8px 20px #0004;transition:.45s;display:flex;flex-direction:column}
 .card div{flex:1;min-height:0;background:#ffc9d9 center/cover;display:grid;place-items:center;font-size:70px}
 .card p{font:700 18px/3 "Aref Ruqaa",serif}
-.count{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;direction:ltr}
+.count{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(4px,2vw,8px);direction:ltr}
 .count b{display:block;font-size:26px}.count span{background:var(--paper);color:#6d1038;border-radius:14px;padding:8px 0;font-size:13px}
 li{list-style:none;background:var(--paper);color:#6d1038;border-radius:14px;margin:12px 0;padding:12px}
 ul{padding:0}small{display:block;opacity:.75}
@@ -33,11 +33,11 @@ ul{padding:0}small{display:block;opacity:.75}
 .h{position:fixed;top:-30px;pointer-events:none;animation:fall linear forwards}
 @keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){.h{display:none}}
-#lock{position:fixed;inset:0;z-index:5;overflow:auto;background:radial-gradient(circle at 50% 0,#7a1535,#2a0510 70%);color:#fff;direction:rtl;padding:max(24px,env(safe-area-inset-top)) 16px}
-.box{max-width:360px;margin:auto}#lock h1{font-size:27px}#msg{color:#ffc4d3;min-height:64px}
+#lock{position:fixed;inset:0;z-index:5;width:100%;height:100%;height:100dvh;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;background:radial-gradient(circle at 50% 0,#7a1535,#2a0510 70%);color:#fff;direction:rtl;padding:max(18px,env(safe-area-inset-top)) 16px max(22px,env(safe-area-inset-bottom))}
+.box{width:100%;max-width:360px;margin:0 auto}#lock h1{font-size:27px}#msg{color:#ffc4d3;min-height:64px}
 .dots{display:flex;justify-content:center;gap:12px;direction:ltr;padding:18px;border-radius:20px;background:#22040d;box-shadow:inset 0 4px 10px #000a,0 1px 0 #ffffff22}
 .dots i{width:16px;height:16px;border-radius:50%;background:#5c2a39;box-shadow:inset 0 2px 3px #0008}.dots i.on{background:radial-gradient(circle at 35% 30%,#fff,#ff5c8a 60%,#a80f43)}
-.pad{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;direction:ltr;margin:20px 0}
+.pad{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,3vw,14px);direction:ltr;margin:20px 0}
 #lock button{border:1px solid #d8a06a66;border-radius:20px;height:66px;font-size:24px;color:#ffedc9;background:linear-gradient(#7d2440,#4a0c1f);box-shadow:inset 0 2px 1px #ffffff30,0 7px 0 #1d030a,0 12px 16px #0008;transition:.08s;touch-action:manipulation}
 #lock button:active{transform:translateY(6px);box-shadow:inset 0 2px 1px #ffffff30,0 1px 0 #1d030a}
 #lock #go{width:100%;background:linear-gradient(#e0457b,#a50f45)}#lock button:disabled{opacity:.4}
@@ -48,7 +48,7 @@ ul{padding:0}small{display:block;opacity:.75}
 .dots{background:#fff5f8;box-shadow:inset 0 4px 10px #c2185b44}.dots i{background:#ffc6d8}
 #lock button{color:#a10e50;border-color:#fff;background:linear-gradient(#fff,#ffd0df);box-shadow:inset 0 2px 1px #fff,0 7px 0 #e0699a,0 12px 16px #8a0f4644}
 #lock #go{color:#fff;background:linear-gradient(#ff6fa3,#d81b64)}
-#rose{position:fixed;inset:0;z-index:4;background:radial-gradient(circle at 50% 45%,#4a0d2b,#12020a 75%)}
+#rose{position:fixed;inset:0;z-index:4;width:100%;height:100vh;height:100dvh;overflow:hidden;background:radial-gradient(circle at 50% 45%,#4a0d2b,#12020a 75%)}
 #rose canvas{width:100%;height:100%;display:block}
 #next{position:absolute;bottom:calc(24px + env(safe-area-inset-bottom,0px));left:50%;translate:-50%;white-space:nowrap}
 .letter{border:8px dotted #ff9fc0;box-shadow:0 0 0 6px var(--paper),0 18px 30px #8a0f4633}
@@ -62,27 +62,41 @@ h1,h2{text-shadow:0 2px 0 #ffffff55}
 .player{background:var(--paper);color:#6d1038;border-radius:30px;padding:24px 16px;box-shadow:0 10px 0 #e0699a,0 20px 30px #8a0f4644}
 .disc{width:110px;height:110px;margin:auto;border-radius:50%;font-size:38px;line-height:110px;background:radial-gradient(circle,#fff 28%,#e0457b 30%,#8a0f46 60%,#e0457b)}
 .playing .disc{animation:spin 4s linear infinite}@keyframes spin{to{rotate:360deg}}
-.player input{margin:10px 0 0;padding:0;border:0;accent-color:#d81b64}.btns{display:flex;justify-content:center;gap:10px}
+.player input{margin:10px 0 0;padding:0;border:0;accent-color:#d81b64}.btns{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:10px}
 .btns button{padding:10px 16px;box-shadow:0 5px 0 #8a0f46}.btns button:active{transform:translateY(4px);box-shadow:none}
-body::after{content:"";position:fixed;inset:0;z-index:-2;background:linear-gradient(var(--bg),var(--bg2))}
-body{background:transparent}html{background:var(--bg);-webkit-text-size-adjust:100%}
-button,canvas,#lock,.env{-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+body::after{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:linear-gradient(var(--bg),var(--bg2))}
+body{background:transparent}
+button,canvas,#lock,.env{-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}button{touch-action:manipulation}canvas{max-width:100%}
 #rose canvas{touch-action:none}#bq{width:100%;height:min(125vw,520px);touch-action:pan-y;cursor:grab}
 .letter,.player,.count span{transform:perspective(700px) rotateX(4deg);box-shadow:0 8px 0 #e0699a,0 18px 28px #8a0f4644}
 .env{transform:perspective(600px) rotateX(10deg);box-shadow:0 10px 0 #d9608f,0 24px 30px #8a0f4655}
-@media(max-height:700px){#lock h1{font-size:22px}#lock button{height:52px;font-size:20px}.pad{gap:10px;margin:12px 0}.dots{padding:12px}#msg{min-height:44px}}
+@media(max-height:700px){
+ #lock{padding-top:max(10px,env(safe-area-inset-top));padding-bottom:max(12px,env(safe-area-inset-bottom))}
+ #lock h1{font-size:22px;line-height:1.35}
+ #lock button{height:52px;min-height:48px;font-size:20px}
+ .pad{gap:8px;margin:10px 0}
+ .dots{padding:10px}
+ #msg{min-height:38px}
+}
+@media(max-width:360px){
+ body{font-size:16px}
+ .btns{gap:7px}
+ .btns button{padding:9px 11px;font-size:15px}
+ .count b{font-size:21px}
+ .count span{font-size:12px}
+}
 #cv2{width:100%;height:min(150vw,620px);border-radius:28px;background:radial-gradient(circle at 50% 45%,#4a0d2b,#12020a 75%);touch-action:pan-y;cursor:grab}
 </style></head><body>
 
 <div id="lock"><div class="box">
 <h1>ادخلي يا حبيبة عمري ❤️</h1>
-<p id="msg">الباسورد إيه يا تحفتي؟ 🥹💗</p>
+<p id="msg">اكتبي الباسورد يننوشتي💗</p>
 <div class="dots" id="dots"></div>
 <div class="pad" id="pad"></div>
-<button id="go">يلا افتحي مفاجأتك ❤️</button>
+<button id="go">افتحي مفاجئتك يقلب بابا ❤️</button>
 </div></div>
 
-<div id="rose" hidden><canvas id="cv" aria-label="وردة ليلي بمبي بتتفتح"></canvas><button id="next">كملي يا قلبي 💌</button></div>
+<div id="rose" hidden><canvas id="cv" aria-label="وردة ليلي بمبي بتتفتح"></canvas><button id="next">كملي يدلوعتي 💌</button></div>
 
 <section id="s1">
 <div class="env" id="env"><div class="flap"></div><div class="seal">♥</div></div>
@@ -98,8 +112,8 @@ button,canvas,#lock,.env{-webkit-user-select:none;user-select:none;-webkit-tap-h
 <input type="range" id="seek" min="0" max="100" value="0" aria-label="مكان الأغنية"><div id="time" dir="ltr">0:00</div>
 <div class="btns" dir="ltr"><button id="bk" aria-label="رجّع ١٠ ثواني">⏪ 10</button><button id="pp" aria-label="تشغيل أو إيقاف">▶</button><button id="fw" aria-label="قدّم ١٠ ثواني">10 ⏩</button></div></div></section>
 <section><h2>بقالنا سوا</h2><div class="count" id="count"></div><p>وكل ثانية بحبك أكتر</p></section>
-<section><h2>بوكيه ليكي يا ندي 👑</h2><canvas id="bq" aria-label="بوكيه ورد بمبي وحواليه فراشات"></canvas><p>لفّيه بصباعك يمين وشمال</p></section>
-<section><canvas id="cv2" aria-label="وردة ليلي بمبي منوّرة"></canvas><h2 dir="ltr">For Nada</h2><p>حرّكها بصباعك</p></section>
+<section><h2>بوكيه ليكي ي ندي 👑</h2><canvas id="bq" aria-label="بوكيه ورد بمبي وحواليه فراشات"></canvas><p>لفّيه بصباعك يمين وشمال</p></section>
+<section><canvas id="cv2" aria-label="وردة ليلي بمبي منوّرة"></canvas><h2 dir="ltr">For Nada</h2><p>حركيها بصباعك</p></section>
 <section><button id="again">اقري الجواب تاني</button></section>
 </main>
 
